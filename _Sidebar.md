@@ -17,6 +17,7 @@
 
 - [Connecting printers](Connecting-printers)
 - [AMS and spools](AMS-and-spools)
+- [Prints and filament use](Prints-and-filament-use)
 - [Bridge reference](Bridge-reference)
 
 **Running your own copy**
