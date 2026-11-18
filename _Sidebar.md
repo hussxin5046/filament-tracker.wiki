@@ -4,6 +4,8 @@
 
 - [Getting started](Getting-started)
 - [Inventory](Inventory)
+- [Locations](Locations)
+- [Labels and scanning](Labels-and-scanning)
 - [Machines](Machines)
 - [Maintenance](Maintenance)
 - [Jobs and the queue](Jobs-and-queue)
@@ -17,6 +19,7 @@
 
 - [Connecting printers](Connecting-printers)
 - [AMS and spools](AMS-and-spools)
+- [Spool tags (OpenSpool)](Spool-tags)
 - [Prints and filament use](Prints-and-filament-use)
 - [Bridge reference](Bridge-reference)
 

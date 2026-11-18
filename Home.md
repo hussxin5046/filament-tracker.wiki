@@ -10,13 +10,15 @@ New here? Start with **[Getting started](Getting-started)**.
 | --- | --- |
 | [Getting started](Getting-started) | Signing in, guest sessions, creating a workspace, finding your way around |
 | [Inventory](Inventory) | Adding items, changing stock, offcuts, tool life, reordering |
+| [Locations](Locations) | Rooms, shelves and bins: what is in each, putting things away |
+| [Labels and scanning](Labels-and-scanning) | Printing QR labels for items and locations, scanning them with a phone or inside Wrkbench |
 | [Machines](Machines) | Machines, attached hardware and slots, a machine's own page |
 | [Maintenance](Maintenance) | Recurring servicing by date or hours, logging a service |
 | [Jobs and the queue](Jobs-and-queue) | Creating and finishing jobs, costs, the order jobs run in |
 | [Job requests](Job-requests) | Letting people outside the workshop ask for jobs |
 | [Dashboard and reports](Dashboard-and-reports) | Overview, the daily report, the activity log and undo |
 | [Members and roles](Members-and-roles) | Sharing a workspace and who can do what |
-| [Catalogue and settings](Catalogue-and-settings) | Categories, units, locations, suppliers, the built-in catalogue, appearance, your account |
+| [Catalogue and settings](Catalogue-and-settings) | Categories, units, suppliers, the built-in catalogue, appearance, your account |
 | [Backups, import and export](Backups-and-data) | Exporting a workspace, importing from a spreadsheet |
 
 ## Connected printers
@@ -25,6 +27,7 @@ New here? Start with **[Getting started](Getting-started)**.
 | --- | --- |
 | [Connecting printers](Connecting-printers) | Step by step: add a bridge, connect a Bambu Lab printer, check it works |
 | [AMS and spools](AMS-and-spools) | What appears once a printer is connected, and how spools get linked to stock |
+| [Spool tags (OpenSpool)](Spool-tags) | NFC stickers that open a spool when tapped, and "scan, then insert" for spools the printer cannot identify |
 | [Prints and filament use](Prints-and-filament-use) | How prints become jobs and how the filament they use is taken from stock |
 | [Bridge reference](Bridge-reference) | Running, updating and moving the bridge; commands; what to do when something is wrong |
 
