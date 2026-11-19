@@ -20,6 +20,7 @@
 - [Connecting printers](Connecting-printers)
 - [AMS and spools](AMS-and-spools)
 - [Spool tags (OpenSpool)](Spool-tags)
+- [Location displays](Location-displays)
 - [Prints and filament use](Prints-and-filament-use)
 - [Bridge reference](Bridge-reference)
 
