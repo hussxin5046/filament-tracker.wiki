@@ -11,14 +11,14 @@ New here? Start with **[Getting started](Getting-started)**.
 | [Getting started](Getting-started) | Signing in, guest sessions, creating a workspace, finding your way around |
 | [Inventory](Inventory) | Adding items, changing stock, offcuts, tool life, reordering |
 | [Locations](Locations) | Rooms, shelves and bins: what is in each, putting things away |
-| [Labels and scanning](Labels-and-scanning) | Printing QR labels for items and locations, scanning them with a phone or inside Wrkbench |
+| [Labels and scanning](Labels-and-scanning) | Printing QR labels for items and locations, scanning them with a phone, inside Wrkbench or with a barcode scanner |
 | [Machines](Machines) | Machines, attached hardware and slots, a machine's own page |
 | [Maintenance](Maintenance) | Recurring servicing by date or hours, logging a service |
-| [Jobs and the queue](Jobs-and-queue) | Creating and finishing jobs, costs, the order jobs run in |
+| [Jobs and the queue](Jobs-and-queue) | Creating and finishing jobs, costs, the order jobs run in, grouping jobs into projects |
 | [Job requests](Job-requests) | Letting people outside the workshop ask for jobs |
 | [Dashboard and reports](Dashboard-and-reports) | Overview, the daily report, the activity log and undo |
 | [Members and roles](Members-and-roles) | Sharing a workspace and who can do what |
-| [Catalogue and settings](Catalogue-and-settings) | Categories, units, suppliers, the built-in catalogue, appearance, your account |
+| [Catalogue and settings](Catalogue-and-settings) | Categories, units, suppliers, the built-in catalogue, appearance, menu order, your account |
 | [Backups, import and export](Backups-and-data) | Exporting a workspace, importing from a spreadsheet |
 
 ## Connected printers
